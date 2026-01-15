@@ -1,8 +1,8 @@
 Michael Sargent
-NET-330, [Date]
+NET-330, 1/15/2026
 
 -----
-#  [Lab name] ,Tech Journal
+#  Lab 1-1: Simple Network Hardware lab ,Tech Journal
 -----
 `Overview:`
 This Lab was an introduction to using cisco routers in a hardware environment in order for two devices a Laptop and Server to ping one another over switches and a single router. We uses a CISCO 1841 router and NETGEAR switches. we hosted KALI Linux on the two client machines, screenshots of configuration and pings are found below.
