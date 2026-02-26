@@ -1,7 +1,5 @@
 # 📚 NET-330 Networking Study Guide
 
-> Non-graded reference. Questions drawn from class readings, labs, assignments, and posted notes.
-
 ---
 
 ## Table of Contents
